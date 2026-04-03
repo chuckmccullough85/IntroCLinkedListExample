@@ -1,0 +1,13 @@
+*
+!*/
+!*.*
+/* ignore .o files */
+*.o
+/* ignore .a files */
+*.a
+/* ignore .so files */
+*.so
+/* ignore .dll files */
+*.dll
+/* ignore .exe files */
+*.exe
